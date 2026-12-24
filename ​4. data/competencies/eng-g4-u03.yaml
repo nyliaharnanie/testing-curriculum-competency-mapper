@@ -1,0 +1,23 @@
+unit_id: "ENG-G4-U03"
+grade_level: 4
+standard_code: "SYN-ENG-4.INF.03"
+learning_objective: "Evaluate two short informational passages on the same topic to determine which text provides stronger factual support."
+bloom_level: "Evaluate"
+assessment_criteria:
+  - level: "Emerging"
+    score: 1
+    descriptor: "States a personal preference for one passage without referencing facts or details from either text."
+  - level: "Developing"
+    score: 2
+    descriptor: "Identifies basic facts in each passage but struggles to judge which evidence better supports the main claim."
+  - level: "Proficient"
+    score: 3
+    descriptor: "Compares factual details across both passages and justifies which text is better supported using at least two cited examples."
+  - level: "Exemplary"
+    score: 4
+    descriptor: "Critically weighs the relevance and specificity of evidence in both passages, cites multiple examples, and notes any missing information."
+mastery_tags:
+  - "informational-text"
+  - "evidence-evaluation"
+  - "critical-reading"
+  - "text-comparison"
