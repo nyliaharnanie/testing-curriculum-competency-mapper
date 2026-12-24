@@ -1,0 +1,88 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$id: "https://example.org/schemas/competency-unit/v1.0.0"
+title: "Primary English Competency Unit"
+description: "Auditable schema for primary school English competency units and analytic rubrics."
+type: object
+additionalProperties: false
+
+required:
+  - unit_id
+  - grade_level
+  - standard_code
+  - learning_objective
+  - bloom_level
+  - assessment_criteria
+  - mastery_tags
+
+properties:
+  unit_id:
+    type: string
+    description: "Immutable repository identifier (e.g., ENG-G2-U01)."
+    pattern: "^ENG-G[1-6]-U\\d{2}$"
+
+  grade_level:
+    type: integer
+    description: "Primary school grade/year level (1 through 6)."
+    minimum: 1
+    maximum: 6
+
+  standard_code:
+    type: string
+    description: "Canonical syllabus standard code (e.g., SYN-ENG-2.RC.01)."
+    pattern: "^SYN-ENG-[1-6]\\.[A-Z]{2,3}\\.\\d{2}$"
+
+  learning_objective:
+    type: string
+    description: "Measurable, student-centered outcome statement."
+    minLength: 15
+    maxLength: 300
+
+  bloom_level:
+    type: string
+    description: "Revised Bloom's Taxonomy cognitive domain level."
+    enum:
+      - Remember
+      - Understand
+      - Apply
+      - Analyze
+      - Evaluate
+      - Create
+
+  assessment_criteria:
+    type: array
+    description: "Four-tier analytic rubric defining observable mastery levels."
+    minItems: 4
+    maxItems: 4
+    items:
+      type: object
+      additionalProperties: false
+      required:
+        - level
+        - score
+        - descriptor
+      properties:
+        level:
+          type: string
+          enum:
+            - Emerging
+            - Developing
+            - Proficient
+            - Exemplary
+        score:
+          type: integer
+          minimum: 1
+          maximum: 4
+        descriptor:
+          type: string
+          minLength: 15
+          maxLength: 300
+
+  mastery_tags:
+    type: array
+    description: "Normalized kebab-case skill tags for cross-grade alignment and LMS filtering."
+    minItems: 1
+    maxItems: 8
+    uniqueItems: true
+    items:
+      type: string
+      pattern: "^[a-z0-9]+(-[a-z0-9]+)*$"
