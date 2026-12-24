@@ -1,0 +1,22 @@
+unit_id: "ENG-G2-U01"
+grade_level: 2
+standard_code: "SYN-ENG-2.RC.01"
+learning_objective: "Sequence the beginning, middle, and end of a short illustrated story and explain how one event leads to the next."
+bloom_level: "Understand"
+assessment_criteria:
+  - level: "Emerging"
+    score: 1
+    descriptor: "Recalls isolated details or characters from the story with prompting, without ordering events."
+  - level: "Developing"
+    score: 2
+    descriptor: "Identifies at least two story events in order, with partial support to explain how they connect."
+  - level: "Proficient"
+    score: 3
+    descriptor: "Accurately orders beginning, middle, and end events and states one clear cause-and-effect link."
+  - level: "Exemplary"
+    score: 4
+    descriptor: "Accurately sequences all key events, explains multiple cause-and-effect links, and predicts a logical alternative ending."
+mastery_tags:
+  - "reading-comprehension"
+  - "narrative-sequence"
+  - "cause-and-effect"
